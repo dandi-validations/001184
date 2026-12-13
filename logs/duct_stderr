@@ -1,0 +1,347 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:36:23,857 [    INFO] Validating 309 files
+2026-12-13 04:36:37,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:37,422 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:37,606 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,124 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,128 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,193 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,547 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:36:38,857 [    INFO] [1/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:38,857 [    INFO] [2/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:39,085 [    INFO] [3/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:39,575 [    INFO] [4/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:39,619 [    INFO] [5/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:39,659 [    INFO] [6/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:39,718 [    INFO] [7/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:40,152 [    INFO] [8/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:42,474 [    INFO] [9/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:42,901 [    INFO] [10/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:42,956 [    INFO] [11/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:43,385 [    INFO] [12/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:43,607 [    INFO] [13/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:43,924 [    INFO] [14/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:44,129 [    INFO] [15/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:44,237 [    INFO] [16/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:46,505 [    INFO] [17/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:46,727 [    INFO] [18/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,013 [    INFO] [19/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,199 [    INFO] [20/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,199 [    INFO] [21/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,643 [    INFO] [22/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,817 [    INFO] [23/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:47,982 [    INFO] [24/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:50,414 [    INFO] [25/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:50,465 [    INFO] [26/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:50,914 [    INFO] [27/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:51,136 [    INFO] [28/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:51,214 [    INFO] [29/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:51,421 [    INFO] [30/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:51,596 [    INFO] [31/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:51,970 [    INFO] [32/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:54,252 [    INFO] [33/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:54,291 [    INFO] [34/309] sub-115/sub-115_ses-session-hheise-M115-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:54,495 [    INFO] [35/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:54,979 [    INFO] [36/309] sub-115/sub-115_ses-session-hheise-M115-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:55,010 [    INFO] [37/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:55,253 [    INFO] [38/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:55,873 [    INFO] [39/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:55,908 [    INFO] [40/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:58,127 [    INFO] [41/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:365: RuntimeWarning: All-NaN slice encountered
+  start_times.append(float(np.nanmin(time_intervals["start_time"][:NELEMS])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-13 04:36:58,499 [    INFO] [42/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:58,592 [    INFO] [43/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-21-01_behavior+image+ophys.nwb: 17 issues
+2026-12-13 04:36:58,772 [    INFO] [44/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:59,038 [    INFO] [45/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:59,064 [    INFO] [46/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:36:59,627 [    INFO] [47/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:00,066 [    INFO] [48/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:02,030 [    INFO] [49/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:02,374 [    INFO] [50/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:02,440 [    INFO] [51/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:02,723 [    INFO] [52/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:03,097 [    INFO] [53/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:03,203 [    INFO] [54/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:03,226 [    INFO] [55/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:03,990 [    INFO] [56/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:05,672 [    INFO] [57/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:06,252 [    INFO] [58/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:06,412 [    INFO] [59/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:06,709 [    INFO] [60/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:06,941 [    INFO] [61/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:07,198 [    INFO] [62/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:07,277 [    INFO] [63/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:07,749 [    INFO] [64/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:09,571 [    INFO] [65/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:09,869 [    INFO] [66/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:10,389 [    INFO] [67/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:10,459 [    INFO] [68/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-26-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:10,960 [    INFO] [69/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:11,083 [    INFO] [70/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:11,203 [    INFO] [71/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:11,620 [    INFO] [72/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:13,569 [    INFO] [73/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:13,917 [    INFO] [74/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:14,584 [    INFO] [75/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:14,634 [    INFO] [76/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:14,943 [    INFO] [77/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:15,201 [    INFO] [78/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:15,388 [    INFO] [79/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:15,637 [    INFO] [80/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:17,709 [    INFO] [81/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:17,731 [    INFO] [82/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:18,105 [    INFO] [83/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:18,484 [    INFO] [84/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:18,695 [    INFO] [85/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:19,030 [    INFO] [86/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:19,215 [    INFO] [87/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:19,629 [    INFO] [88/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:21,381 [    INFO] [89/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:21,784 [    INFO] [90/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:21,955 [    INFO] [91/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:22,242 [    INFO] [92/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:22,370 [    INFO] [93/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:22,467 [    INFO] [94/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:23,023 [    INFO] [95/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:23,765 [    INFO] [96/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:25,437 [    INFO] [97/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:25,611 [    INFO] [98/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:26,060 [    INFO] [99/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:26,164 [    INFO] [100/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:26,372 [    INFO] [101/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:26,502 [    INFO] [102/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:26,937 [    INFO] [103/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:27,755 [    INFO] [104/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:28,906 [    INFO] [105/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:29,746 [    INFO] [106/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:29,944 [    INFO] [107/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:30,517 [    INFO] [108/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:30,992 [    INFO] [109/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:31,013 [    INFO] [110/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:31,497 [    INFO] [111/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:31,698 [    INFO] [112/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:32,998 [    INFO] [113/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:33,702 [    INFO] [114/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:33,971 [    INFO] [115/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:34,294 [    INFO] [116/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:34,709 [    INFO] [117/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:35,276 [    INFO] [118/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:35,401 [    INFO] [119/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:35,501 [    INFO] [120/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:36,996 [    INFO] [121/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:37,436 [    INFO] [122/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:37,739 [    INFO] [123/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:38,295 [    INFO] [124/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:38,489 [    INFO] [125/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:39,266 [    INFO] [126/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:39,680 [    INFO] [127/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:39,684 [    INFO] [128/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:41,052 [    INFO] [129/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:41,299 [    INFO] [130/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:41,654 [    INFO] [131/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:42,043 [    INFO] [132/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:42,451 [    INFO] [133/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:43,132 [    INFO] [134/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:43,810 [    INFO] [135/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:43,923 [    INFO] [136/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:44,688 [    INFO] [137/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:45,306 [    INFO] [138/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:45,626 [    INFO] [139/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:46,075 [    INFO] [140/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:46,161 [    INFO] [141/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:47,080 [    INFO] [142/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:47,834 [    INFO] [143/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:47,965 [    INFO] [144/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:48,481 [    INFO] [145/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:48,812 [    INFO] [146/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:49,745 [    INFO] [147/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:50,212 [    INFO] [148/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:50,445 [    INFO] [149/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:50,905 [    INFO] [150/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:51,863 [    INFO] [151/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:52,230 [    INFO] [152/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:52,476 [    INFO] [153/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:52,872 [    INFO] [154/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:53,560 [    INFO] [155/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:54,135 [    INFO] [156/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:54,432 [    INFO] [157/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:54,911 [    INFO] [158/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:55,499 [    INFO] [159/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:56,189 [    INFO] [160/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:56,444 [    INFO] [161/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:56,540 [    INFO] [162/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:57,323 [    INFO] [163/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:58,440 [    INFO] [164/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:58,717 [    INFO] [165/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:59,081 [    INFO] [166/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:37:59,411 [    INFO] [167/309] sub-116/sub-116_ses-session-hheise-M116-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:00,131 [    INFO] [168/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:00,664 [    INFO] [169/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:00,930 [    INFO] [170/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:01,530 [    INFO] [171/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:02,689 [    INFO] [172/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:03,145 [    INFO] [173/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:03,371 [    INFO] [174/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:03,723 [    INFO] [175/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:04,149 [    INFO] [176/309] sub-116/sub-116_ses-session-hheise-M116-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:04,700 [    INFO] [177/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:05,092 [    INFO] [178/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:05,729 [    INFO] [179/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:06,471 [    INFO] [180/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:06,878 [    INFO] [181/309] sub-122/sub-122_ses-session-hheise-M122-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:07,254 [    INFO] [182/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:07,609 [    INFO] [183/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:07,950 [    INFO] [184/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:08,424 [    INFO] [185/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:09,023 [    INFO] [186/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:09,706 [    INFO] [187/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:10,353 [    INFO] [188/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:10,692 [    INFO] [189/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:11,012 [    INFO] [190/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:11,312 [    INFO] [191/309] sub-122/sub-122_ses-session-hheise-M122-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:11,685 [    INFO] [192/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:12,209 [    INFO] [193/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:12,981 [    INFO] [194/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:13,692 [    INFO] [195/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:14,278 [    INFO] [196/309] sub-110/sub-110_ses-session-hheise-M110-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:14,406 [    INFO] [197/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:14,960 [    INFO] [198/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:15,143 [    INFO] [199/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:15,268 [    INFO] [200/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:15,931 [    INFO] [201/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:16,843 [    INFO] [202/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:17,547 [    INFO] [203/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:18,030 [    INFO] [204/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:18,186 [    INFO] [205/309] sub-110/sub-110_ses-session-hheise-M110-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:18,637 [    INFO] [206/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:18,986 [    INFO] [207/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:19,193 [    INFO] [208/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:19,857 [    INFO] [209/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:20,661 [    INFO] [210/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:21,181 [    INFO] [211/309] sub-114/sub-114_ses-session-hheise-M114-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:21,836 [    INFO] [212/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:22,270 [    INFO] [213/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:22,715 [    INFO] [214/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:22,873 [    INFO] [215/309] sub-114/sub-114_ses-session-hheise-M114-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:22,926 [    INFO] [216/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:23,722 [    INFO] [217/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:24,540 [    INFO] [218/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:25,375 [    INFO] [219/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:25,543 [    INFO] [220/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:26,316 [    INFO] [221/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:26,692 [    INFO] [222/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:26,855 [    INFO] [223/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:27,036 [    INFO] [224/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:27,393 [    INFO] [225/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:28,445 [    INFO] [226/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:29,215 [    INFO] [227/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:29,303 [    INFO] [228/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:30,378 [    INFO] [229/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:30,659 [    INFO] [230/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:31,345 [    INFO] [231/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:31,503 [    INFO] [232/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:31,901 [    INFO] [233/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:32,483 [    INFO] [234/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:33,420 [    INFO] [235/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:33,592 [    INFO] [236/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:34,379 [    INFO] [237/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:34,456 [    INFO] [238/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:35,197 [    INFO] [239/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:35,701 [    INFO] [240/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:35,834 [    INFO] [241/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:36,379 [    INFO] [242/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:37,322 [    INFO] [243/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:37,859 [    INFO] [244/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:38,324 [    INFO] [245/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:38,457 [    INFO] [246/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:39,131 [    INFO] [247/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:39,353 [    INFO] [248/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:40,175 [    INFO] [249/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:40,245 [    INFO] [250/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:41,066 [    INFO] [251/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:41,540 [    INFO] [252/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:42,204 [    INFO] [253/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:42,308 [    INFO] [254/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:43,170 [    INFO] [255/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:43,184 [    INFO] [256/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:44,173 [    INFO] [257/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:44,177 [    INFO] [258/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:45,091 [    INFO] [259/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:45,131 [    INFO] [260/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:46,032 [    INFO] [261/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:46,327 [    INFO] [262/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:47,072 [    INFO] [263/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:47,210 [    INFO] [264/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:48,365 [    INFO] [265/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:48,415 [    INFO] [266/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:49,054 [    INFO] [267/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:49,169 [    INFO] [268/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:49,582 [    INFO] [269/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:50,200 [    INFO] [270/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:50,902 [    INFO] [271/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:51,228 [    INFO] [272/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:52,070 [    INFO] [273/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:52,335 [    INFO] [274/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:53,211 [    INFO] [275/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:53,657 [    INFO] [276/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:53,829 [    INFO] [277/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:54,162 [    INFO] [278/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:54,949 [    INFO] [279/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:55,509 [    INFO] [280/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:56,102 [    INFO] [281/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:56,323 [    INFO] [282/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-28-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:57,309 [    INFO] [283/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:57,814 [    INFO] [284/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-26-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:57,870 [    INFO] [285/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:58,222 [    INFO] [286/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-04-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:58,636 [    INFO] [287/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:38:59,231 [    INFO] [288/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:00,021 [    INFO] [289/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:00,284 [    INFO] [290/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-03-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:01,325 [    INFO] [291/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:01,845 [    INFO] [292/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:02,079 [    INFO] [293/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:02,306 [    INFO] [294/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-01-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:02,531 [    INFO] [295/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-25-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:03,113 [    INFO] [296/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:03,881 [    INFO] [297/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-23-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:04,603 [    INFO] [298/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:05,232 [    INFO] [299/309] sub-69/sub-69_ses-session-hheise-M069-2021-02-28-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:05,631 [    INFO] [300/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-03-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:05,924 [    INFO] [301/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:06,163 [    INFO] [302/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-04-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:06,306 [    INFO] [303/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-01-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:06,814 [    INFO] [304/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:07,445 [    INFO] [305/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:07,917 [    INFO] [306/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:08,643 [    INFO] [307/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:08,996 [    INFO] [308/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:09,009 [    INFO] [309/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-13 04:39:10,286 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1250
+By severity:
+  WARNING: 941
+  INFO: 309
+By validator:
+  nwbinspector: 941
+  dandi: 309
+By standard:
+  N/A: 941
+  DANDI-LAYOUT: 309
+2026-12-13 04:39:10,289 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.36.21Z-4123.log
+2026-12-13 04:39:11,107 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.39.11Z-71383.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
