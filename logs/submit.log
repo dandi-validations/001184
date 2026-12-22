@@ -1,0 +1,734 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-22T14:34:26+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-22T14:34:26+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001184 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001184 --output ./derivatives bash './code/run.sh' '.' '001184' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001184/draft/dandiset.yaml?versionId=U6NdEsnTH072z3e82x5A1Gf5YJVCmfF_'"...
+2026-12-22T14:34:26+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001184 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-108/sub-108_ses-session-hheise-M108-2022-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-110/sub-110_ses-session-hheise-M110-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-111/sub-111_ses-session-hheise-M111-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-113/sub-113_ses-session-hheise-M113-2022-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-114/sub-114_ses-session-hheise-M114-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-115/sub-115_ses-session-hheise-M115-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-116/sub-116_ses-session-hheise-M116-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-121/sub-121_ses-session-hheise-M121-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-12-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-122/sub-122_ses-session-hheise-M122-2022-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-09-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-33/sub-33_ses-session-hheise-M033-2020-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-26-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-09-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-09-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-02-25-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-02-26-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-02-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-02-28-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-01-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-03-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-09-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-08-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-41/sub-41_ses-session-hheise-M041-2020-09-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-04-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-02-28-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-63/sub-63_ses-session-hheise-M063-2021-03-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-01-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-03-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-04-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-07-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-06-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-69/sub-69_ses-session-hheise-M069-2021-03-23-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-83/sub-83_ses-session-hheise-M083-2021-08-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-16-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-85/sub-85_ses-session-hheise-M085-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-16-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-86/sub-86_ses-session-hheise-M086-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-89/sub-89_ses-session-hheise-M089-2021-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-16-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-08-05-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-90/sub-90_ses-session-hheise-M090-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-08-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-91/sub-91_ses-session-hheise-M091-2021-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-14-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-93/sub-93_ses-session-hheise-M093-2021-08-17-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-09-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-10-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-20-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-19-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-21-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-18-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-08-08-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-27-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-24-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-07-30-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-08-02-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-08-11-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-08-15-01_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001184/sub-95/sub-95_ses-session-hheise-M095-2021-08-17-01_behavior+image+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 309)
+Registered 309 of 309 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001184 (--missing-file-content=stream, -J 8) ===
+2026-12-22 14:34:33,590 [    INFO] Validating 309 files
+2026-12-22 14:34:43,167 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:43,971 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:44,153 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:44,434 [    INFO] [1/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:44,470 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:44,523 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:44,627 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:44,977 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:45,084 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:34:45,155 [    INFO] [2/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:45,495 [    INFO] [3/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:45,566 [    INFO] [4/309] sub-114/sub-114_ses-session-hheise-M114-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:45,938 [    INFO] [5/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:45,939 [    INFO] [6/309] sub-114/sub-114_ses-session-hheise-M114-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:46,315 [    INFO] [7/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:46,514 [    INFO] [8/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:47,884 [    INFO] [9/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:48,434 [    INFO] [10/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:48,996 [    INFO] [11/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:49,375 [    INFO] [12/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:49,728 [    INFO] [13/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:49,861 [    INFO] [14/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:49,954 [    INFO] [15/309] sub-114/sub-114_ses-session-hheise-M114-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:50,049 [    INFO] [16/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:51,143 [    INFO] [17/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:51,539 [    INFO] [18/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:52,048 [    INFO] [19/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:52,644 [    INFO] [20/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:52,862 [    INFO] [21/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:53,251 [    INFO] [22/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:53,671 [    INFO] [23/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:53,718 [    INFO] [24/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:54,856 [    INFO] [25/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:55,378 [    INFO] [26/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:55,787 [    INFO] [27/309] sub-90/sub-90_ses-session-hheise-M090-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:55,842 [    INFO] [28/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:56,169 [    INFO] [29/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:56,995 [    INFO] [30/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:57,106 [    INFO] [31/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:34:58,058 [    INFO] [32/309] sub-33/sub-33_ses-session-hheise-M033-2020-09-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:09,735 [    INFO] [33/309] sub-90/sub-90_ses-session-hheise-M090-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,177 [    INFO] [34/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,399 [    INFO] [35/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,538 [    INFO] [36/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,606 [    INFO] [37/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,649 [    INFO] [38/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,656 [    INFO] [39/309] sub-33/sub-33_ses-session-hheise-M033-2020-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,833 [    INFO] [40/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:13,871 [    INFO] [41/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:16,438 [    INFO] [42/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,203 [    INFO] [43/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,431 [    INFO] [44/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,570 [    INFO] [45/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,682 [    INFO] [46/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,815 [    INFO] [47/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,843 [    INFO] [48/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:17,912 [    INFO] [49/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:19,721 [    INFO] [50/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:20,567 [    INFO] [51/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:20,602 [    INFO] [52/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:21,043 [    INFO] [53/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:21,293 [    INFO] [54/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:21,468 [    INFO] [55/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:21,518 [    INFO] [56/309] sub-95/sub-95_ses-session-hheise-M095-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:21,755 [    INFO] [57/309] sub-95/sub-95_ses-session-hheise-M095-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:23,239 [    INFO] [58/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:23,781 [    INFO] [59/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:24,040 [    INFO] [60/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:24,419 [    INFO] [61/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:24,612 [    INFO] [62/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:24,945 [    INFO] [63/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:25,019 [    INFO] [64/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:25,243 [    INFO] [65/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:26,554 [    INFO] [66/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:27,238 [    INFO] [67/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:27,251 [    INFO] [68/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:27,441 [    INFO] [69/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:27,898 [    INFO] [70/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:28,368 [    INFO] [71/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:28,533 [    INFO] [72/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:28,963 [    INFO] [73/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:30,055 [    INFO] [74/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:30,762 [    INFO] [75/309] sub-89/sub-89_ses-session-hheise-M089-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:31,094 [    INFO] [76/309] sub-89/sub-89_ses-session-hheise-M089-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:31,334 [    INFO] [77/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-23-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:31,677 [    INFO] [78/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-04-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:31,851 [    INFO] [79/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:32,076 [    INFO] [80/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:32,324 [    INFO] [81/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:33,429 [    INFO] [82/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-03-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:34,092 [    INFO] [83/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:34,508 [    INFO] [84/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-01-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:34,980 [    INFO] [85/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:35,134 [    INFO] [86/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:35,145 [    INFO] [87/309] sub-69/sub-69_ses-session-hheise-M069-2021-02-28-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:35,601 [    INFO] [88/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:35,698 [    INFO] [89/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:36,746 [    INFO] [90/309] sub-69/sub-69_ses-session-hheise-M069-2021-03-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:37,213 [    INFO] [91/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:37,978 [    INFO] [92/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:38,185 [    INFO] [93/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:38,335 [    INFO] [94/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:38,773 [    INFO] [95/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:38,797 [    INFO] [96/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:39,074 [    INFO] [97/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:39,936 [    INFO] [98/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:40,482 [    INFO] [99/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:41,046 [    INFO] [100/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:41,464 [    INFO] [101/309] sub-121/sub-121_ses-session-hheise-M121-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:41,531 [    INFO] [102/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:41,972 [    INFO] [103/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:42,387 [    INFO] [104/309] sub-121/sub-121_ses-session-hheise-M121-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:42,506 [    INFO] [105/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:43,671 [    INFO] [106/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:43,824 [    INFO] [107/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:44,370 [    INFO] [108/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:45,042 [    INFO] [109/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:45,321 [    INFO] [110/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:45,442 [    INFO] [111/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:45,922 [    INFO] [112/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-26-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:46,140 [    INFO] [113/309] sub-41/sub-41_ses-session-hheise-M041-2020-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:47,235 [    INFO] [114/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:47,411 [    INFO] [115/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:47,744 [    INFO] [116/309] sub-41/sub-41_ses-session-hheise-M041-2020-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:48,242 [    INFO] [117/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-03-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:48,259 [    INFO] [118/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:48,684 [    INFO] [119/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:49,091 [    INFO] [120/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-28-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:49,219 [    INFO] [121/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:50,184 [    INFO] [122/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-26-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:50,772 [    INFO] [123/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-01-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:50,955 [    INFO] [124/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:51,455 [    INFO] [125/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:51,538 [    INFO] [126/309] sub-63/sub-63_ses-session-hheise-M063-2021-02-25-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:52,029 [    INFO] [127/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:52,571 [    INFO] [128/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:52,709 [    INFO] [129/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-04-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:53,425 [    INFO] [130/309] sub-63/sub-63_ses-session-hheise-M063-2021-03-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:53,918 [    INFO] [131/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:54,247 [    INFO] [132/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:54,661 [    INFO] [133/309] sub-122/sub-122_ses-session-hheise-M122-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:55,181 [    INFO] [134/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:55,547 [    INFO] [135/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:56,179 [    INFO] [136/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:56,207 [    INFO] [137/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:56,760 [    INFO] [138/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:57,207 [    INFO] [139/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:57,471 [    INFO] [140/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:58,602 [    INFO] [141/309] sub-122/sub-122_ses-session-hheise-M122-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:58,631 [    INFO] [142/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:58,954 [    INFO] [143/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:59,206 [    INFO] [144/309] sub-122/sub-122_ses-session-hheise-M122-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:35:59,533 [    INFO] [145/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:00,518 [    INFO] [146/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:00,686 [    INFO] [147/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:00,881 [    INFO] [148/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:02,252 [    INFO] [149/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:02,271 [    INFO] [150/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:02,452 [    INFO] [151/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:02,527 [    INFO] [152/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:02,801 [    INFO] [153/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:04,197 [    INFO] [154/309] sub-110/sub-110_ses-session-hheise-M110-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:04,223 [    INFO] [155/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:04,256 [    INFO] [156/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:05,841 [    INFO] [157/309] sub-110/sub-110_ses-session-hheise-M110-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:05,881 [    INFO] [158/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:06,314 [    INFO] [159/309] sub-110/sub-110_ses-session-hheise-M110-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:06,329 [    INFO] [160/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:06,392 [    INFO] [161/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:07,538 [    INFO] [162/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:07,657 [    INFO] [163/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:08,217 [    INFO] [164/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:09,138 [    INFO] [165/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:09,364 [    INFO] [166/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:365: RuntimeWarning: All-NaN slice encountered
+  start_times.append(float(np.nanmin(time_intervals["start_time"][:NELEMS])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:36:09,853 [    INFO] [167/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-21-01_behavior+image+ophys.nwb: 17 issues
+2026-12-22 14:36:09,954 [    INFO] [168/309] sub-115/sub-115_ses-session-hheise-M115-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:10,483 [    INFO] [169/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:11,161 [    INFO] [170/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:11,511 [    INFO] [171/309] sub-115/sub-115_ses-session-hheise-M115-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:11,740 [    INFO] [172/309] sub-115/sub-115_ses-session-hheise-M115-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:13,215 [    INFO] [173/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-06-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:13,460 [    INFO] [174/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:13,507 [    INFO] [175/309] sub-116/sub-116_ses-session-hheise-M116-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:13,778 [    INFO] [176/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:13,856 [    INFO] [177/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:14,471 [    INFO] [178/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:15,366 [    INFO] [179/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:15,616 [    INFO] [180/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-07-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:16,517 [    INFO] [181/309] sub-116/sub-116_ses-session-hheise-M116-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:17,226 [    INFO] [182/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:17,300 [    INFO] [183/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:17,339 [    INFO] [184/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:17,383 [    INFO] [185/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:17,940 [    INFO] [186/309] sub-116/sub-116_ses-session-hheise-M116-2022-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:18,381 [    INFO] [187/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:19,138 [    INFO] [188/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:19,751 [    INFO] [189/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:20,648 [    INFO] [190/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:21,008 [    INFO] [191/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:21,116 [    INFO] [192/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:21,166 [    INFO] [193/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:21,311 [    INFO] [194/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:21,862 [    INFO] [195/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:22,459 [    INFO] [196/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:23,193 [    INFO] [197/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:24,082 [    INFO] [198/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:24,278 [    INFO] [199/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:24,689 [    INFO] [200/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:24,812 [    INFO] [201/309] sub-86/sub-86_ses-session-hheise-M086-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:24,818 [    INFO] [202/309] sub-86/sub-86_ses-session-hheise-M086-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:25,674 [    INFO] [203/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:25,895 [    INFO] [204/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:26,493 [    INFO] [205/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:27,300 [    INFO] [206/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:27,443 [    INFO] [207/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:27,760 [    INFO] [208/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:28,100 [    INFO] [209/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:28,271 [    INFO] [210/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:29,329 [    INFO] [211/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:29,468 [    INFO] [212/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:30,000 [    INFO] [213/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:30,676 [    INFO] [214/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:30,775 [    INFO] [215/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:30,973 [    INFO] [216/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:31,417 [    INFO] [217/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:31,542 [    INFO] [218/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:33,070 [    INFO] [219/309] sub-83/sub-83_ses-session-hheise-M083-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:33,203 [    INFO] [220/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:33,363 [    INFO] [221/309] sub-83/sub-83_ses-session-hheise-M083-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:33,849 [    INFO] [222/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:33,856 [    INFO] [223/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:34,396 [    INFO] [224/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:34,918 [    INFO] [225/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:35,169 [    INFO] [226/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:36,410 [    INFO] [227/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:36,608 [    INFO] [228/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:36,888 [    INFO] [229/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:37,106 [    INFO] [230/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:37,388 [    INFO] [231/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:37,846 [    INFO] [232/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:38,453 [    INFO] [233/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:38,786 [    INFO] [234/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:39,411 [    INFO] [235/309] sub-91/sub-91_ses-session-hheise-M091-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:40,074 [    INFO] [236/309] sub-91/sub-91_ses-session-hheise-M091-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:40,221 [    INFO] [237/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:40,671 [    INFO] [238/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:40,745 [    INFO] [239/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:41,488 [    INFO] [240/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:41,692 [    INFO] [241/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:42,573 [    INFO] [242/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:43,163 [    INFO] [243/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:43,330 [    INFO] [244/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:43,569 [    INFO] [245/309] sub-108/sub-108_ses-session-hheise-M108-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:44,370 [    INFO] [246/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:44,497 [    INFO] [247/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:44,876 [    INFO] [248/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:45,009 [    INFO] [249/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:45,891 [    INFO] [250/309] sub-108/sub-108_ses-session-hheise-M108-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:46,540 [    INFO] [251/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:46,898 [    INFO] [252/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:47,125 [    INFO] [253/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:47,715 [    INFO] [254/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:47,987 [    INFO] [255/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:48,494 [    INFO] [256/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:48,718 [    INFO] [257/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:49,622 [    INFO] [258/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:50,143 [    INFO] [259/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:50,442 [    INFO] [260/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-17-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:50,834 [    INFO] [261/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:51,274 [    INFO] [262/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:51,392 [    INFO] [263/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:51,906 [    INFO] [264/309] sub-93/sub-93_ses-session-hheise-M093-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:52,258 [    INFO] [265/309] sub-93/sub-93_ses-session-hheise-M093-2021-07-20-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:52,858 [    INFO] [266/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:53,585 [    INFO] [267/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:54,176 [    INFO] [268/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:54,332 [    INFO] [269/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-14-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:54,958 [    INFO] [270/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:55,006 [    INFO] [271/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:55,485 [    INFO] [272/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-16-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:56,074 [    INFO] [273/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:56,173 [    INFO] [274/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-19-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:57,233 [    INFO] [275/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:57,718 [    INFO] [276/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:57,765 [    INFO] [277/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:58,034 [    INFO] [278/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:58,648 [    INFO] [279/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:58,882 [    INFO] [280/309] sub-85/sub-85_ses-session-hheise-M085-2021-07-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:59,626 [    INFO] [281/309] sub-85/sub-85_ses-session-hheise-M085-2021-08-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:36:59,821 [    INFO] [282/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:01,072 [    INFO] [283/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:01,258 [    INFO] [284/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:01,420 [    INFO] [285/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:01,447 [    INFO] [286/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:01,874 [    INFO] [287/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:02,426 [    INFO] [288/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:03,158 [    INFO] [289/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:03,448 [    INFO] [290/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:04,618 [    INFO] [291/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:04,637 [    INFO] [292/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:04,897 [    INFO] [293/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:05,217 [    INFO] [294/309] sub-113/sub-113_ses-session-hheise-M113-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:05,335 [    INFO] [295/309] sub-113/sub-113_ses-session-hheise-M113-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:06,258 [    INFO] [296/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-18-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:06,448 [    INFO] [297/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:06,976 [    INFO] [298/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-15-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:07,872 [    INFO] [299/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-02-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:08,036 [    INFO] [300/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-30-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:08,262 [    INFO] [301/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-24-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:08,604 [    INFO] [302/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-09-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:08,772 [    INFO] [303/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-27-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:09,521 [    INFO] [304/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-11-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:09,828 [    INFO] [305/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-05-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:10,005 [    INFO] [306/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-12-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:10,848 [    INFO] [307/309] sub-111/sub-111_ses-session-hheise-M111-2022-09-08-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:11,155 [    INFO] [308/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-10-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:11,536 [    INFO] [309/309] sub-111/sub-111_ses-session-hheise-M111-2022-08-21-01_behavior+image+ophys.nwb: 3 issues
+2026-12-22 14:37:12,875 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1250
+By severity:
+  WARNING: 941
+  INFO: 309
+By validator:
+  nwbinspector: 941
+  dandi: 309
+By standard:
+  N/A: 941
+  DANDI-LAYOUT: 309
+2026-12-22 14:37:12,879 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.34.31Z-3797.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-22 14:37:13,535 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.37.13Z-71054.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001184/001184/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001184/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-22T14:37:18+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001184 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001184 --output ./derivatives bash './code/run.sh' '.' '001184' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001184/draft/dandiset.yaml?versionId=U6NdEsnTH072z3e82x5A1Gf5YJVCmfF_'
+Log files location: ./logs/duct_
+Wall Clock Time: 171.848 sec
+Memory Peak Usage (RSS): 2.5 GB
+Memory Average Usage (RSS): 2.1 GB
+Virtual Memory Peak Usage (VSZ): 5.5 TB
+Virtual Memory Average Usage (VSZ): 2.0 TB
+Memory Peak Percentage: 13.90%
+Memory Average Percentage: 11.86%
+CPU Peak Usage: 442.70%
+Average CPU Usage: 155.79%
+
